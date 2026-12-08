@@ -1,0 +1,11 @@
+# ключи и доступы: в GitHub не попадают никогда
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+# служебное
+.DS_Store
+node_modules/
+.venv/
+out/
