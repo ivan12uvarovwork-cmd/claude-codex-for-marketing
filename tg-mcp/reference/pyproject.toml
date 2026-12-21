@@ -1,0 +1,10 @@
+[project]
+name = "tg-marketing-mcp"
+version = "0.1.0"
+description = "Свой MCP-сервер для Telegram: аналитика каналов и публикация с оградой"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.2,<2",
+    "telethon",
+    "python-dotenv",
+]

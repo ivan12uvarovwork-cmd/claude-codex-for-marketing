@@ -1,0 +1,11 @@
+# Секреты и сессия Telegram: никогда не в git
+.env
+*.session
+*.session-journal
+allowed_channels.txt
+
+# Python
+.venv/
+__pycache__/
+*.py[oc]
+.DS_Store
