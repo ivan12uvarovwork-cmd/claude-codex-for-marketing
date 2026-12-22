@@ -17,7 +17,10 @@
 | 9 | Рекламные кабинеты и креативы | открывается перед занятием |
 | 10 | Соцсети, автоматизации и защита проектов | открывается перед занятием |
 
-Дополнительное задание после занятия 2: свое подключение агента к Telegram — [tg-mcp](tg-mcp/README.md).
+## Бонусные материалы
+
+- **Свой личный VPN (DigitalOcean + WireGuard через ИИ-агента):** [vpn-wireguard](vpn-wireguard/README.md) · [короткая PDF-брошюра](vpn-wireguard/svoy-vpn-digitalocean-wireguard.pdf) — чистый личный IP в Европе для VS Code, агентов и телефона (на DigitalOcean в целом дается $5 бесплатно).
+- **Дополнительное задание после занятия 2 (Telegram MCP):** [tg-mcp](tg-mcp/README.md) — свое подключение агента к Telegram и разбор каналов конкурентов.
 
 ## Как работать с раздаткой
 
@@ -32,7 +35,8 @@ Claude Code или Codex. Промпты одинаковые. На заняти
 
 ## Подготовка до старта
 
-Скачай подробную PDF-инструкцию: [podgotovka-k-kursu.pdf](podgotovka-k-kursu.pdf) (VPN, подписка и установка VS Code).
+- Подробная PDF-инструкция: [podgotovka-k-kursu.pdf](podgotovka-k-kursu.pdf) (VPN, подписка и установка VS Code).
+- Бонусный гайд «Свой личный VPN на DigitalOcean + WireGuard»: [vpn-wireguard](vpn-wireguard/README.md) · [короткая PDF-брошюра](vpn-wireguard/svoy-vpn-digitalocean-wireguard.pdf).
 
 ## Установка
 

@@ -1,0 +1,11 @@
+# Никогда не отправлять ключи и конфиги VPN в GitHub
+*.conf
+*.key
+*.pem
+*.pub
+id_ed25519*
+id_rsa*
+.env
+.env.*
+!.env.example
+.DS_Store
