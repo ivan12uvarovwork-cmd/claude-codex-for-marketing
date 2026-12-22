@@ -1,11 +1,10 @@
-# Промпт 3. Ставим 5 скилов и собираем «ДНК Клиента»
+# Промпт 3. Копируем 5 скилов модуля в проект
 
 **Агент:** Claude Code, Google Antigravity или Codex — текст одинаковый.
 
 ```text
-Скопируй все 5 навыков из https://github.com/ivan12uvarovwork-cmd/claude-codex-for-marketing (папка lesson-03/skills/: dnk-klienta, jtbd-analysis, product-funnel, offer-builder, content-plan) в 00-ai-config/skills/ и свяжи с папкой навыков моего агента (без привязки к чужому GitHub).
-Затем примени навык dnk-klienta к данным из 01-о-проекте/ и 02-исследования/ (особенно комментарии.md и swot.md) для нашего главного сегмента ЦА.
-Сохрани полный 5-частный разбор + 10–12 вопросов для живого CustDev-интервью в 03-стратегия/dnk-klienta.md. Факты отделяй от гипотез.
+Скопируй 5 навыков из https://github.com/ivan12uvarovwork-cmd/claude-codex-for-marketing (папка lesson-03/skills/: dnk-klienta, jtbd-analysis, product-funnel, offer-builder, content-plan) в 00-ai-config/skills/ и свяжи с папкой навыков моего агента (Claude Code: .claude/skills, Antigravity / Codex: .agents/skills).
+Привязку к чужому GitHub не делай. Подтверди списком, что видишь все 5 новых навыков, и кратко напиши по 1 строке, за что отвечает каждый.
 ```
 
-**Проверь себя:** в `03-стратегия/dnk-klienta.md` прописаны все 5 частей живым языком клиентов (боли, «ночные» страхи, мифы, триггеры) и есть 10–12 вопросов, с которыми можно идти на живой CustDev.
+**Проверь себя:** в `00-ai-config/skills/` появились все 5 папок навыков, агент их видит — теперь применяем их шаг за шагом, начиная с `dnk-klienta`.
